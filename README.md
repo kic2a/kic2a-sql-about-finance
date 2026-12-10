@@ -1,0 +1,1 @@
+# kic2a-sql-about-finance
